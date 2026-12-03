@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-02T11:49:09.206Z",
+ "fetchedAt": "2026-12-03T15:53:57.639Z",
  "products": [
   {
    "path": "chill-claus",
@@ -1579,8 +1579,8 @@
    "tags": [
     "christmas"
    ],
-   "image": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_FRONT_46be88da32.png?fit=clamp&bg=262626&mark64=LzljZDJiY2Y1LTkyZGYtNGQyMS05ZDNlLTAzZWU3YzFjNTU3Ng&markw=205&markx=143&marky=67&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=cd39ac45210a59e529fb154abd7a131d",
-   "thumb": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_FRONT_46be88da32.png?fit=clamp&bg=262626&mark64=LzljZDJiY2Y1LTkyZGYtNGQyMS05ZDNlLTAzZWU3YzFjNTU3Ng&markw=205&markx=143&marky=67&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=cd39ac45210a59e529fb154abd7a131d",
+   "image": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_FRONT_46be88da32.png?fit=clamp&bg=262626&mark64=LzljZDJiY2Y1LTkyZGYtNGQyMS05ZDNlLTAzZWU3YzFjNTU3Ng&markw=188&markx=150&marky=75&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=b5d605dd578c19d570a1db339b87519f",
+   "thumb": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_FRONT_46be88da32.png?fit=clamp&bg=262626&mark64=LzljZDJiY2Y1LTkyZGYtNGQyMS05ZDNlLTAzZWU3YzFjNTU3Ng&markw=188&markx=150&marky=75&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=b5d605dd578c19d570a1db339b87519f",
    "stealthy": false,
    "title": "Two Titles Mom and Grandma T-Shirt | Funny Family Christmas Design",
    "description": "A cozy snowman badge celebrating the double role of mom and grandma. A heartfelt Christmas shirt for women who wear both titles proudly, made for family gatherings, gift exchanges and everyday holiday wear.",
@@ -1620,7 +1620,7 @@
      "variantId": "hanes-5250",
      "defaultColor": "Black",
      "priceCents": 1973,
-     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_FRONT_46be88da32.png?fit=clamp&bg=262626&mark64=LzljZDJiY2Y1LTkyZGYtNGQyMS05ZDNlLTAzZWU3YzFjNTU3Ng&markw=205&markx=143&marky=67&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=cd39ac45210a59e529fb154abd7a131d",
+     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_FRONT_46be88da32.png?fit=clamp&bg=262626&mark64=LzljZDJiY2Y1LTkyZGYtNGQyMS05ZDNlLTAzZWU3YzFjNTU3Ng&markw=188&markx=150&marky=75&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=b5d605dd578c19d570a1db339b87519f",
      "sizePrices": [
       [
        "S",
@@ -1669,7 +1669,7 @@
      "variantId": "ceramic-11",
      "defaultColor": "Black",
      "priceCents": 1341,
-     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/ElevenOunceMugWhite_FRONT-v1_b51a18c584.png?fit=clamp&bg=000000&mark64=LzljZDJiY2Y1LTkyZGYtNGQyMS05ZDNlLTAzZWU3YzFjNTU3Ng&markw=236&markx=168&marky=104&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=d5585bc0b240d122f89320ae7fd9a6ea",
+     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/ElevenOunceMugWhite_FRONT-v1_b51a18c584.png?fit=clamp&bg=000000&mark64=LzljZDJiY2Y1LTkyZGYtNGQyMS05ZDNlLTAzZWU3YzFjNTU3Ng&markw=216&markx=176&marky=113&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=195800d658e3f63ae8ca3a59cc655b77",
      "sizePrices": [
       [
        "11oz",
@@ -1682,15 +1682,15 @@
      "category": "Phone Cases",
      "price": "$16.58",
      "colors": [
-      "White"
+      "Black"
      ],
      "sizes": [
       "only"
      ],
      "variantId": "iphone-15-clear",
-     "defaultColor": "White",
+     "defaultColor": "Black",
      "priceCents": 1658,
-     "defaultImage": "https://banksy.gearint.com/mockuplite?overlayPath=https%3A%2F%2Fgearlaunch-product-images-secure.imgix.net%2Fimg%2Fproduct%2FIP15_JIC_B_2cc53b4368.png%3Fs%3D9274955d8a095835714a2a64d7fb0ea1&artPath=https%3A%2F%2Fgearlaunch-prod-imgix-secure.imgix.net%2F9cd2bcf5-92df-4d21-9d3e-03ee7c1c5576%3Ffit%3Dclamp%26bg%3DFFFFFF%26ixlib%3Djava-1.1.0%26s%3Dd122223cf4b3bbbbf725b53a91801e42&offsetX=120&offsetY=0&imageWidth=240&bgColor=FFFFFF&mockupWidth=480",
+     "defaultImage": "https://banksy.gearint.com/mockuplite?overlayPath=https%3A%2F%2Fgearlaunch-product-images-secure.imgix.net%2Fimg%2Fproduct%2FIP15_JIC_B_2cc53b4368.png%3Fs%3D9274955d8a095835714a2a64d7fb0ea1&artPath=https%3A%2F%2Fgearlaunch-prod-imgix-secure.imgix.net%2F9cd2bcf5-92df-4d21-9d3e-03ee7c1c5576%3Ffit%3Dclamp%26bg%3D000000%26ixlib%3Djava-1.1.0%26s%3D1f60d4aa02b6ec8e865fdcefab0855d2&offsetX=127&offsetY=172&imageWidth=224&bgColor=000000&mockupWidth=480",
      "sizePrices": [
       [
        "only",
@@ -1711,7 +1711,7 @@
      "variantId": "galaxy-s24-clear",
      "defaultColor": "White",
      "priceCents": 1658,
-     "defaultImage": "https://banksy.gearint.com/mockuplite?overlayPath=https%3A%2F%2Fgearlaunch-product-images-secure.imgix.net%2Fimg%2Fproduct%2FSGS24-C_73987ca4e5.png%3Fs%3D466944b03b84ba22d1ef0767d88933a3&artPath=https%3A%2F%2Fgearlaunch-prod-imgix-secure.imgix.net%2F9cd2bcf5-92df-4d21-9d3e-03ee7c1c5576%3Ffit%3Dclamp%26bg%3DFFFFFF%26ixlib%3Djava-1.1.0%26s%3Dd122223cf4b3bbbbf725b53a91801e42&offsetX=135&offsetY=38&imageWidth=205&bgColor=FFFFFF&mockupWidth=480",
+     "defaultImage": "https://banksy.gearint.com/mockuplite?overlayPath=https%3A%2F%2Fgearlaunch-product-images-secure.imgix.net%2Fimg%2Fproduct%2FSGS24-C_73987ca4e5.png%3Fs%3D466944b03b84ba22d1ef0767d88933a3&artPath=https%3A%2F%2Fgearlaunch-prod-imgix-secure.imgix.net%2F9cd2bcf5-92df-4d21-9d3e-03ee7c1c5576%3Ffit%3Dclamp%26bg%3DFFFFFF%26ixlib%3Djava-1.1.0%26s%3Dd122223cf4b3bbbbf725b53a91801e42&offsetX=141&offsetY=184&imageWidth=191&bgColor=FFFFFF&mockupWidth=480",
      "sizePrices": [
       [
        "only",
@@ -1732,7 +1732,7 @@
      "variantId": "canvas-16x20",
      "defaultColor": "Black",
      "priceCents": 2684,
-     "defaultImage": "https://banksy.gearint.com/mockuplite?overlayPath=https%3A%2F%2Fgearlaunch-product-images-secure.imgix.net%2Fimg%2Fproduct%2FCanvasPrint-16x20_ffd8cb80d7.png%3Fs%3D580f6aaa4e500fdfe71143705476f83c&artPath=https%3A%2F%2Fgearlaunch-prod-imgix-secure.imgix.net%2F9cd2bcf5-92df-4d21-9d3e-03ee7c1c5576%3Ffit%3Dclamp%26bg%3D000000%26ixlib%3Djava-1.1.0%26s%3D1f60d4aa02b6ec8e865fdcefab0855d2&offsetX=45&offsetY=19&imageWidth=388&bgColor=000000&mockupWidth=480",
+     "defaultImage": "https://banksy.gearint.com/mockuplite?overlayPath=https%3A%2F%2Fgearlaunch-product-images-secure.imgix.net%2Fimg%2Fproduct%2FCanvasPrint-16x20_ffd8cb80d7.png%3Fs%3D580f6aaa4e500fdfe71143705476f83c&artPath=https%3A%2F%2Fgearlaunch-prod-imgix-secure.imgix.net%2F9cd2bcf5-92df-4d21-9d3e-03ee7c1c5576%3Ffit%3Dclamp%26bg%3D000000%26ixlib%3Djava-1.1.0%26s%3D1f60d4aa02b6ec8e865fdcefab0855d2&offsetX=95&offsetY=73&imageWidth=283&bgColor=000000&mockupWidth=480",
      "sizePrices": [
       [
        "only",
