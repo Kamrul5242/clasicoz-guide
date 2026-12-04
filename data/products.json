@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-03T15:53:57.639Z",
+ "fetchedAt": "2026-12-04T13:34:27.411Z",
  "products": [
   {
    "path": "chill-claus",
@@ -23,18 +23,9 @@
      "price": "$19.73",
      "colors": [
       "Black",
-      "Carolina Blue",
-      "Deep Red",
       "Fatigue Green",
       "Forest Green",
-      "Gold",
-      "Light Blue",
-      "Light Steel",
-      "Maroon",
-      "Orange",
-      "Pink",
-      "Sand",
-      "White"
+      "Maroon"
      ],
      "sizes": [
       "S",
@@ -90,15 +81,9 @@
      "category": "Apparel",
      "price": "$31.57",
      "colors": [
-      "Ash Grey",
       "Black",
       "Dark Heather",
-      "Graphite Heather",
-      "Light Blue",
-      "Light Pink",
-      "Sand",
-      "Sport Grey",
-      "White"
+      "Graphite Heather"
      ],
      "sizes": [
       "S",
@@ -250,20 +235,19 @@
    ]
   },
   {
-   "path": "merry-metal",
-   "name": "Merry Metal T-Shirt | Skull Santa Heavy Metal Christmas Design",
+   "path": "two-titles-mom-and-grandma-shirt",
+   "name": "Two Titles Mom and Grandma T-Shirt | Funny Family Christmas Design",
    "price": "$19.73",
    "tags": [
-    "christmas",
-    "clasicoz"
+    "christmas"
    ],
-   "image": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_BACK_40e61d69b0.png?fit=clamp&bg=262626&mark64=LzEyZDVmOGFhLTE0MzQtNGU4MC05ZWVjLWNlMzA0MDI5MWNiYw&markw=199&markx=138&marky=43&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=6251015c8796669e66a3318430f6281c",
-   "thumb": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_BACK_40e61d69b0.png?fit=clamp&bg=262626&mark64=LzEyZDVmOGFhLTE0MzQtNGU4MC05ZWVjLWNlMzA0MDI5MWNiYw&markw=199&markx=138&marky=43&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=6251015c8796669e66a3318430f6281c",
+   "image": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_FRONT_46be88da32.png?fit=clamp&bg=262626&mark64=LzljZDJiY2Y1LTkyZGYtNGQyMS05ZDNlLTAzZWU3YzFjNTU3Ng&markw=188&markx=150&marky=75&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=b5d605dd578c19d570a1db339b87519f",
+   "thumb": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_FRONT_46be88da32.png?fit=clamp&bg=262626&mark64=LzljZDJiY2Y1LTkyZGYtNGQyMS05ZDNlLTAzZWU3YzFjNTU3Ng&markw=188&markx=150&marky=75&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=b5d605dd578c19d570a1db339b87519f",
    "stealthy": false,
-   "title": "Merry Metal T-Shirt | Skull Santa Heavy Metal Christmas Design",
-   "description": null,
+   "title": "Two Titles Mom and Grandma T-Shirt | Funny Family Christmas Design",
+   "description": "A cozy snowman badge celebrating the double role of mom and grandma. A heartfelt Christmas shirt for women who wear both titles proudly, made for family gatherings, gift exchanges and everyday holiday wear.",
    "active": true,
-   "campaignId": "35293210823",
+   "campaignId": "35350830005",
    "products": [
     {
      "type": "Unisex Short Sleeve Classic Tee",
@@ -273,8 +257,17 @@
       "Black",
       "Charcoal Heather",
       "Deep Forest",
+      "Deep Red",
+      "Deep Royal",
+      "Fatigue Green",
+      "Gold",
+      "Kelly Green",
       "Maroon",
-      "Navy"
+      "Navy",
+      "Orange",
+      "Pink",
+      "Purple",
+      "Sand"
      ],
      "sizes": [
       "S",
@@ -289,7 +282,7 @@
      "variantId": "hanes-5250",
      "defaultColor": "Black",
      "priceCents": 1973,
-     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_BACK_40e61d69b0.png?fit=clamp&bg=262626&mark64=LzEyZDVmOGFhLTE0MzQtNGU4MC05ZWVjLWNlMzA0MDI5MWNiYw&markw=199&markx=138&marky=43&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=6251015c8796669e66a3318430f6281c",
+     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_FRONT_46be88da32.png?fit=clamp&bg=262626&mark64=LzljZDJiY2Y1LTkyZGYtNGQyMS05ZDNlLTAzZWU3YzFjNTU3Ng&markw=188&markx=150&marky=75&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=b5d605dd578c19d570a1db339b87519f",
      "sizePrices": [
       [
        "S",
@@ -326,159 +319,86 @@
      ]
     },
     {
-     "type": "Unisex Heavyweight Pullover Hoodie",
-     "category": "Apparel",
-     "price": "$31.57",
+     "type": "MUG",
+     "category": "Drinkware",
+     "price": "$13.41",
      "colors": [
-      "Black",
-      "Dark Heather",
-      "Maroon",
-      "Navy"
+      "Black"
      ],
      "sizes": [
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "11oz"
      ],
-     "variantId": "gildan-18500",
+     "variantId": "ceramic-11",
      "defaultColor": "Black",
-     "priceCents": 3157,
-     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/PulloverHoodie_BACK_2a0ffeb278.png?fit=clamp&bg=262626&mark64=LzEyZDVmOGFhLTE0MzQtNGU4MC05ZWVjLWNlMzA0MDI5MWNiYw&markw=197&markx=138&marky=67&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=8e4b3f347b930aef5fd1768638ce32d8",
+     "priceCents": 1341,
+     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/ElevenOunceMugWhite_FRONT-v1_b51a18c584.png?fit=clamp&bg=000000&mark64=LzljZDJiY2Y1LTkyZGYtNGQyMS05ZDNlLTAzZWU3YzFjNTU3Ng&markw=216&markx=176&marky=113&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=195800d658e3f63ae8ca3a59cc655b77",
      "sizePrices": [
       [
-       "S",
+       "11oz",
        0
-      ],
-      [
-       "M",
-       0
-      ],
-      [
-       "L",
-       0
-      ],
-      [
-       "XL",
-       0
-      ],
-      [
-       "2XL",
-       400
-      ],
-      [
-       "3XL",
-       500
-      ],
-      [
-       "4XL",
-       600
-      ],
-      [
-       "5XL",
-       600
       ]
      ]
     },
     {
-     "type": "Unisex Fleece Pullover Sweatshirt",
-     "category": "Apparel",
-     "price": "$29.20",
+     "type": "IPHONE CLEAR CASE",
+     "category": "Phone Cases",
+     "price": "$16.58",
      "colors": [
-      "Black",
-      "Dark Heather",
-      "Deep Forest",
-      "Maroon",
-      "Navy"
+      "Black"
      ],
      "sizes": [
-      "S",
-      "M",
-      "L",
-      "XL",
-      "3XL",
-      "4XL",
-      "2XL"
+      "only"
      ],
-     "variantId": "hanes-P1607",
+     "variantId": "iphone-15-clear",
      "defaultColor": "Black",
-     "priceCents": 2920,
-     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/SweatshirtCrew_BACK_63869201ea.png?fit=clamp&bg=262626&mark64=LzEyZDVmOGFhLTE0MzQtNGU4MC05ZWVjLWNlMzA0MDI5MWNiYw&markw=205&markx=134&marky=54&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=f2cf8d5ca7010effe836d6ab66769886",
+     "priceCents": 1658,
+     "defaultImage": "https://banksy.gearint.com/mockuplite?overlayPath=https%3A%2F%2Fgearlaunch-product-images-secure.imgix.net%2Fimg%2Fproduct%2FIP15_JIC_B_2cc53b4368.png%3Fs%3D9274955d8a095835714a2a64d7fb0ea1&artPath=https%3A%2F%2Fgearlaunch-prod-imgix-secure.imgix.net%2F9cd2bcf5-92df-4d21-9d3e-03ee7c1c5576%3Ffit%3Dclamp%26bg%3D000000%26ixlib%3Djava-1.1.0%26s%3D1f60d4aa02b6ec8e865fdcefab0855d2&offsetX=127&offsetY=172&imageWidth=224&bgColor=000000&mockupWidth=480",
      "sizePrices": [
       [
-       "S",
+       "only",
        0
-      ],
-      [
-       "M",
-       0
-      ],
-      [
-       "L",
-       0
-      ],
-      [
-       "XL",
-       0
-      ],
-      [
-       "3XL",
-       500
-      ],
-      [
-       "4XL",
-       600
       ]
      ]
     },
     {
-     "type": "Womens Relaxed Fit Tee",
-     "category": "Apparel",
-     "price": "$19.73",
+     "type": "SAMSUNG GALAXY CLEAR CASE",
+     "category": "Phone Cases",
+     "price": "$16.58",
      "colors": [
-      "Black",
-      "Navy"
+      "White"
      ],
      "sizes": [
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL",
-      "3XL"
+      "only"
      ],
-     "variantId": "hanes-5680",
-     "defaultColor": "Black",
-     "priceCents": 1973,
-     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/WomensCrew_BACK_9c2cec5036.png?fit=clamp&bg=262626&mark64=LzEyZDVmOGFhLTE0MzQtNGU4MC05ZWVjLWNlMzA0MDI5MWNiYw&markw=184&markx=143&marky=37&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=cbab1c643b961aad3b08ba5910905268",
+     "variantId": "galaxy-s24-clear",
+     "defaultColor": "White",
+     "priceCents": 1658,
+     "defaultImage": "https://banksy.gearint.com/mockuplite?overlayPath=https%3A%2F%2Fgearlaunch-product-images-secure.imgix.net%2Fimg%2Fproduct%2FSGS24-C_73987ca4e5.png%3Fs%3D466944b03b84ba22d1ef0767d88933a3&artPath=https%3A%2F%2Fgearlaunch-prod-imgix-secure.imgix.net%2F9cd2bcf5-92df-4d21-9d3e-03ee7c1c5576%3Ffit%3Dclamp%26bg%3DFFFFFF%26ixlib%3Djava-1.1.0%26s%3Dd122223cf4b3bbbbf725b53a91801e42&offsetX=141&offsetY=184&imageWidth=191&bgColor=FFFFFF&mockupWidth=480",
      "sizePrices": [
       [
-       "S",
+       "only",
        0
-      ],
+      ]
+     ]
+    },
+    {
+     "type": "CANVAS PRINT",
+     "category": "Canvas Prints",
+     "price": "$26.84",
+     "colors": [
+      "Black"
+     ],
+     "sizes": [
+      "only"
+     ],
+     "variantId": "canvas-16x20",
+     "defaultColor": "Black",
+     "priceCents": 2684,
+     "defaultImage": "https://banksy.gearint.com/mockuplite?overlayPath=https%3A%2F%2Fgearlaunch-product-images-secure.imgix.net%2Fimg%2Fproduct%2FCanvasPrint-16x20_ffd8cb80d7.png%3Fs%3D580f6aaa4e500fdfe71143705476f83c&artPath=https%3A%2F%2Fgearlaunch-prod-imgix-secure.imgix.net%2F9cd2bcf5-92df-4d21-9d3e-03ee7c1c5576%3Ffit%3Dclamp%26bg%3D000000%26ixlib%3Djava-1.1.0%26s%3D1f60d4aa02b6ec8e865fdcefab0855d2&offsetX=95&offsetY=73&imageWidth=283&bgColor=000000&mockupWidth=480",
+     "sizePrices": [
       [
-       "M",
+       "only",
        0
-      ],
-      [
-       "L",
-       0
-      ],
-      [
-       "XL",
-       0
-      ],
-      [
-       "2XL",
-       350
-      ],
-      [
-       "3XL",
-       450
       ]
      ]
     }
@@ -506,7 +426,22 @@
      "price": "$19.73",
      "colors": [
       "Ash",
+      "Black",
+      "Carolina Blue",
+      "Charcoal Heather",
+      "Deep Forest",
+      "Deep Red",
+      "Deep Royal",
+      "Forest Green",
+      "Gold",
+      "Kelly Green",
+      "Light Blue",
       "Light Steel",
+      "Maroon",
+      "Navy",
+      "Orange",
+      "Pink",
+      "Purple",
       "Sand",
       "White"
      ],
@@ -564,7 +499,24 @@
      "category": "Apparel",
      "price": "$31.57",
      "colors": [
+      "Ash Grey",
+      "Cardinal Red",
+      "Carolina Blue",
+      "Forest Green",
+      "Graphite Heather",
+      "Heliconia",
+      "Irish Green",
+      "Light Blue",
+      "Light Pink",
+      "Maroon",
+      "Military Green",
+      "Navy",
+      "Purple",
+      "Red",
+      "Royal",
+      "Safety Orange",
       "Sand",
+      "Sport Grey",
       "White"
      ],
      "sizes": [
@@ -621,7 +573,15 @@
      "category": "Apparel",
      "price": "$29.20",
      "colors": [
+      "Black",
+      "Dark Heather",
+      "Deep Red",
+      "Gold",
+      "Light Blue",
       "Light Steel",
+      "Maroon",
+      "Military Green",
+      "Navy",
       "Sand",
       "White"
      ],
@@ -630,9 +590,9 @@
       "M",
       "L",
       "XL",
-      "2XL",
       "3XL",
-      "4XL"
+      "4XL",
+      "2XL"
      ],
      "variantId": "hanes-P1607",
      "defaultColor": "Light Steel",
@@ -670,8 +630,15 @@
      "category": "Apparel",
      "price": "$19.73",
      "colors": [
+      "Black",
+      "Carolina Blue",
+      "Deep Red",
+      "Gold",
       "Light Steel",
-      "White"
+      "Navy",
+      "Purple",
+      "White",
+      "Wow Pink"
      ],
      "sizes": [
       "S",
@@ -1573,176 +1540,6 @@
    ]
   },
   {
-   "path": "two-titles-mom-and-grandma-shirt",
-   "name": "Two Titles Mom and Grandma T-Shirt | Funny Family Christmas Design",
-   "price": "$19.73",
-   "tags": [
-    "christmas"
-   ],
-   "image": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_FRONT_46be88da32.png?fit=clamp&bg=262626&mark64=LzljZDJiY2Y1LTkyZGYtNGQyMS05ZDNlLTAzZWU3YzFjNTU3Ng&markw=188&markx=150&marky=75&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=b5d605dd578c19d570a1db339b87519f",
-   "thumb": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_FRONT_46be88da32.png?fit=clamp&bg=262626&mark64=LzljZDJiY2Y1LTkyZGYtNGQyMS05ZDNlLTAzZWU3YzFjNTU3Ng&markw=188&markx=150&marky=75&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=b5d605dd578c19d570a1db339b87519f",
-   "stealthy": false,
-   "title": "Two Titles Mom and Grandma T-Shirt | Funny Family Christmas Design",
-   "description": "A cozy snowman badge celebrating the double role of mom and grandma. A heartfelt Christmas shirt for women who wear both titles proudly, made for family gatherings, gift exchanges and everyday holiday wear.",
-   "active": true,
-   "campaignId": "35350830005",
-   "products": [
-    {
-     "type": "Unisex Short Sleeve Classic Tee",
-     "category": "Apparel",
-     "price": "$19.73",
-     "colors": [
-      "Black",
-      "Charcoal Heather",
-      "Deep Forest",
-      "Deep Red",
-      "Deep Royal",
-      "Fatigue Green",
-      "Gold",
-      "Kelly Green",
-      "Maroon",
-      "Navy",
-      "Orange",
-      "Pink",
-      "Purple",
-      "Sand"
-     ],
-     "sizes": [
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
-     ],
-     "variantId": "hanes-5250",
-     "defaultColor": "Black",
-     "priceCents": 1973,
-     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_FRONT_46be88da32.png?fit=clamp&bg=262626&mark64=LzljZDJiY2Y1LTkyZGYtNGQyMS05ZDNlLTAzZWU3YzFjNTU3Ng&markw=188&markx=150&marky=75&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=b5d605dd578c19d570a1db339b87519f",
-     "sizePrices": [
-      [
-       "S",
-       0
-      ],
-      [
-       "M",
-       0
-      ],
-      [
-       "L",
-       0
-      ],
-      [
-       "XL",
-       0
-      ],
-      [
-       "2XL",
-       350
-      ],
-      [
-       "3XL",
-       450
-      ],
-      [
-       "4XL",
-       500
-      ],
-      [
-       "5XL",
-       500
-      ]
-     ]
-    },
-    {
-     "type": "MUG",
-     "category": "Drinkware",
-     "price": "$13.41",
-     "colors": [
-      "Black"
-     ],
-     "sizes": [
-      "11oz"
-     ],
-     "variantId": "ceramic-11",
-     "defaultColor": "Black",
-     "priceCents": 1341,
-     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/ElevenOunceMugWhite_FRONT-v1_b51a18c584.png?fit=clamp&bg=000000&mark64=LzljZDJiY2Y1LTkyZGYtNGQyMS05ZDNlLTAzZWU3YzFjNTU3Ng&markw=216&markx=176&marky=113&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=195800d658e3f63ae8ca3a59cc655b77",
-     "sizePrices": [
-      [
-       "11oz",
-       0
-      ]
-     ]
-    },
-    {
-     "type": "IPHONE CLEAR CASE",
-     "category": "Phone Cases",
-     "price": "$16.58",
-     "colors": [
-      "Black"
-     ],
-     "sizes": [
-      "only"
-     ],
-     "variantId": "iphone-15-clear",
-     "defaultColor": "Black",
-     "priceCents": 1658,
-     "defaultImage": "https://banksy.gearint.com/mockuplite?overlayPath=https%3A%2F%2Fgearlaunch-product-images-secure.imgix.net%2Fimg%2Fproduct%2FIP15_JIC_B_2cc53b4368.png%3Fs%3D9274955d8a095835714a2a64d7fb0ea1&artPath=https%3A%2F%2Fgearlaunch-prod-imgix-secure.imgix.net%2F9cd2bcf5-92df-4d21-9d3e-03ee7c1c5576%3Ffit%3Dclamp%26bg%3D000000%26ixlib%3Djava-1.1.0%26s%3D1f60d4aa02b6ec8e865fdcefab0855d2&offsetX=127&offsetY=172&imageWidth=224&bgColor=000000&mockupWidth=480",
-     "sizePrices": [
-      [
-       "only",
-       0
-      ]
-     ]
-    },
-    {
-     "type": "SAMSUNG GALAXY CLEAR CASE",
-     "category": "Phone Cases",
-     "price": "$16.58",
-     "colors": [
-      "White"
-     ],
-     "sizes": [
-      "only"
-     ],
-     "variantId": "galaxy-s24-clear",
-     "defaultColor": "White",
-     "priceCents": 1658,
-     "defaultImage": "https://banksy.gearint.com/mockuplite?overlayPath=https%3A%2F%2Fgearlaunch-product-images-secure.imgix.net%2Fimg%2Fproduct%2FSGS24-C_73987ca4e5.png%3Fs%3D466944b03b84ba22d1ef0767d88933a3&artPath=https%3A%2F%2Fgearlaunch-prod-imgix-secure.imgix.net%2F9cd2bcf5-92df-4d21-9d3e-03ee7c1c5576%3Ffit%3Dclamp%26bg%3DFFFFFF%26ixlib%3Djava-1.1.0%26s%3Dd122223cf4b3bbbbf725b53a91801e42&offsetX=141&offsetY=184&imageWidth=191&bgColor=FFFFFF&mockupWidth=480",
-     "sizePrices": [
-      [
-       "only",
-       0
-      ]
-     ]
-    },
-    {
-     "type": "CANVAS PRINT",
-     "category": "Canvas Prints",
-     "price": "$26.84",
-     "colors": [
-      "Black"
-     ],
-     "sizes": [
-      "only"
-     ],
-     "variantId": "canvas-16x20",
-     "defaultColor": "Black",
-     "priceCents": 2684,
-     "defaultImage": "https://banksy.gearint.com/mockuplite?overlayPath=https%3A%2F%2Fgearlaunch-product-images-secure.imgix.net%2Fimg%2Fproduct%2FCanvasPrint-16x20_ffd8cb80d7.png%3Fs%3D580f6aaa4e500fdfe71143705476f83c&artPath=https%3A%2F%2Fgearlaunch-prod-imgix-secure.imgix.net%2F9cd2bcf5-92df-4d21-9d3e-03ee7c1c5576%3Ffit%3Dclamp%26bg%3D000000%26ixlib%3Djava-1.1.0%26s%3D1f60d4aa02b6ec8e865fdcefab0855d2&offsetX=95&offsetY=73&imageWidth=283&bgColor=000000&mockupWidth=480",
-     "sizePrices": [
-      [
-       "only",
-       0
-      ]
-     ]
-    }
-   ]
-  },
-  {
    "path": "meowy-christmas-cat-shirt",
    "name": "Meowy Christmas T-Shirt | Funny Cat Lover Holiday Design",
    "price": "$19.73",
@@ -1907,6 +1704,241 @@
       [
        "only",
        0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "path": "merry-metal",
+   "name": "Merry Metal T-Shirt | Skull Santa Heavy Metal Christmas Design",
+   "price": "$19.73",
+   "tags": [
+    "christmas",
+    "clasicoz"
+   ],
+   "image": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_BACK_40e61d69b0.png?fit=clamp&bg=262626&mark64=LzEyZDVmOGFhLTE0MzQtNGU4MC05ZWVjLWNlMzA0MDI5MWNiYw&markw=199&markx=138&marky=43&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=6251015c8796669e66a3318430f6281c",
+   "thumb": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_BACK_40e61d69b0.png?fit=clamp&bg=262626&mark64=LzEyZDVmOGFhLTE0MzQtNGU4MC05ZWVjLWNlMzA0MDI5MWNiYw&markw=199&markx=138&marky=43&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=6251015c8796669e66a3318430f6281c",
+   "stealthy": false,
+   "title": "Merry Metal T-Shirt | Skull Santa Heavy Metal Christmas Design",
+   "description": null,
+   "active": true,
+   "campaignId": "35293210823",
+   "products": [
+    {
+     "type": "Unisex Short Sleeve Classic Tee",
+     "category": "Apparel",
+     "price": "$19.73",
+     "colors": [
+      "Black",
+      "Charcoal Heather",
+      "Deep Forest",
+      "Maroon",
+      "Navy"
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+     ],
+     "variantId": "hanes-5250",
+     "defaultColor": "Black",
+     "priceCents": 1973,
+     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/UnisexCrew_BACK_40e61d69b0.png?fit=clamp&bg=262626&mark64=LzEyZDVmOGFhLTE0MzQtNGU4MC05ZWVjLWNlMzA0MDI5MWNiYw&markw=199&markx=138&marky=43&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=6251015c8796669e66a3318430f6281c",
+     "sizePrices": [
+      [
+       "S",
+       0
+      ],
+      [
+       "M",
+       0
+      ],
+      [
+       "L",
+       0
+      ],
+      [
+       "XL",
+       0
+      ],
+      [
+       "2XL",
+       350
+      ],
+      [
+       "3XL",
+       450
+      ],
+      [
+       "4XL",
+       500
+      ],
+      [
+       "5XL",
+       500
+      ]
+     ]
+    },
+    {
+     "type": "Unisex Heavyweight Pullover Hoodie",
+     "category": "Apparel",
+     "price": "$31.57",
+     "colors": [
+      "Black",
+      "Dark Heather",
+      "Maroon",
+      "Navy"
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+     ],
+     "variantId": "gildan-18500",
+     "defaultColor": "Black",
+     "priceCents": 3157,
+     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/PulloverHoodie_BACK_2a0ffeb278.png?fit=clamp&bg=262626&mark64=LzEyZDVmOGFhLTE0MzQtNGU4MC05ZWVjLWNlMzA0MDI5MWNiYw&markw=197&markx=138&marky=67&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=8e4b3f347b930aef5fd1768638ce32d8",
+     "sizePrices": [
+      [
+       "S",
+       0
+      ],
+      [
+       "M",
+       0
+      ],
+      [
+       "L",
+       0
+      ],
+      [
+       "XL",
+       0
+      ],
+      [
+       "2XL",
+       400
+      ],
+      [
+       "3XL",
+       500
+      ],
+      [
+       "4XL",
+       600
+      ],
+      [
+       "5XL",
+       600
+      ]
+     ]
+    },
+    {
+     "type": "Unisex Fleece Pullover Sweatshirt",
+     "category": "Apparel",
+     "price": "$29.20",
+     "colors": [
+      "Black",
+      "Dark Heather",
+      "Deep Forest",
+      "Maroon",
+      "Navy"
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "3XL",
+      "4XL",
+      "2XL"
+     ],
+     "variantId": "hanes-P1607",
+     "defaultColor": "Black",
+     "priceCents": 2920,
+     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/SweatshirtCrew_BACK_63869201ea.png?fit=clamp&bg=262626&mark64=LzEyZDVmOGFhLTE0MzQtNGU4MC05ZWVjLWNlMzA0MDI5MWNiYw&markw=205&markx=134&marky=54&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=f2cf8d5ca7010effe836d6ab66769886",
+     "sizePrices": [
+      [
+       "S",
+       0
+      ],
+      [
+       "M",
+       0
+      ],
+      [
+       "L",
+       0
+      ],
+      [
+       "XL",
+       0
+      ],
+      [
+       "3XL",
+       500
+      ],
+      [
+       "4XL",
+       600
+      ]
+     ]
+    },
+    {
+     "type": "Womens Relaxed Fit Tee",
+     "category": "Apparel",
+     "price": "$19.73",
+     "colors": [
+      "Black",
+      "Navy"
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+     ],
+     "variantId": "hanes-5680",
+     "defaultColor": "Black",
+     "priceCents": 1973,
+     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/WomensCrew_BACK_9c2cec5036.png?fit=clamp&bg=262626&mark64=LzEyZDVmOGFhLTE0MzQtNGU4MC05ZWVjLWNlMzA0MDI5MWNiYw&markw=184&markx=143&marky=37&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=cbab1c643b961aad3b08ba5910905268",
+     "sizePrices": [
+      [
+       "S",
+       0
+      ],
+      [
+       "M",
+       0
+      ],
+      [
+       "L",
+       0
+      ],
+      [
+       "XL",
+       0
+      ],
+      [
+       "2XL",
+       350
+      ],
+      [
+       "3XL",
+       450
       ]
      ]
     }
@@ -2399,9 +2431,6 @@
      "price": "$19.73",
      "colors": [
       "Ash",
-      "Black",
-      "Charcoal Heather",
-      "Navy",
       "White"
      ],
      "sizes": [
@@ -2458,9 +2487,7 @@
      "category": "Apparel",
      "price": "$31.57",
      "colors": [
-      "Black",
-      "Dark Heather",
-      "Navy",
+      "Ash Grey",
       "White"
      ],
      "sizes": [
@@ -2474,9 +2501,9 @@
       "5XL"
      ],
      "variantId": "gildan-18500",
-     "defaultColor": "Black",
+     "defaultColor": "White",
      "priceCents": 3157,
-     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/PulloverHoodie_FRONT_722edad976.png?fit=clamp&bg=262626&mark64=LzYxMDRiMWFjLWM0MjEtNGZiYS05MmM0LWNjODZkMTExOWRiZA&markw=186&markx=148&marky=101&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=63224f46a68f0472eb854f5ac0d371cf",
+     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/PulloverHoodie_FRONT_722edad976.png?fit=clamp&bg=FFFFFF&mark64=LzYxMDRiMWFjLWM0MjEtNGZiYS05MmM0LWNjODZkMTExOWRiZA&markw=186&markx=148&marky=101&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=e314e8aeeafd05d86acb54284afcbb5b",
      "sizePrices": [
       [
        "S",
@@ -2517,9 +2544,6 @@
      "category": "Apparel",
      "price": "$29.20",
      "colors": [
-      "Black",
-      "Dark Heather",
-      "Navy",
       "White"
      ],
      "sizes": [
@@ -2527,14 +2551,14 @@
       "M",
       "L",
       "XL",
+      "2XL",
       "3XL",
-      "4XL",
-      "2XL"
+      "4XL"
      ],
      "variantId": "hanes-P1607",
-     "defaultColor": "Black",
+     "defaultColor": "White",
      "priceCents": 2920,
-     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/SweatshirtCrew_FRONT_25f28e21df.png?fit=clamp&bg=262626&mark64=LzYxMDRiMWFjLWM0MjEtNGZiYS05MmM0LWNjODZkMTExOWRiZA&markw=207&markx=133&marky=80&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=6a057191d3732c6cb2c85a2aa316258a",
+     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/SweatshirtCrew_FRONT_25f28e21df.png?fit=clamp&bg=FFFFFF&mark64=LzYxMDRiMWFjLWM0MjEtNGZiYS05MmM0LWNjODZkMTExOWRiZA&markw=207&markx=133&marky=80&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=83fcb7367abf67744e4f72e57c221996",
      "sizePrices": [
       [
        "S",
@@ -2553,6 +2577,10 @@
        0
       ],
       [
+       "2XL",
+       400
+      ],
+      [
        "3XL",
        500
       ],
@@ -2567,8 +2595,6 @@
      "category": "Apparel",
      "price": "$19.73",
      "colors": [
-      "Black",
-      "Navy",
       "White"
      ],
      "sizes": [
@@ -2580,9 +2606,9 @@
       "3XL"
      ],
      "variantId": "hanes-5680",
-     "defaultColor": "Black",
+     "defaultColor": "White",
      "priceCents": 1973,
-     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/WomensCrew_FRONT_ef1b70af84.png?fit=clamp&bg=262626&mark64=LzYxMDRiMWFjLWM0MjEtNGZiYS05MmM0LWNjODZkMTExOWRiZA&markw=196&markx=136&marky=84&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=ce07b96703e008b0f69b9d9ea6518929",
+     "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/WomensCrew_FRONT_ef1b70af84.png?fit=clamp&bg=FFFFFF&mark64=LzYxMDRiMWFjLWM0MjEtNGZiYS05MmM0LWNjODZkMTExOWRiZA&markw=196&markx=136&marky=84&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=d28741c46b2cdf9f806e27fa5bdca2d5",
      "sizePrices": [
       [
        "S",
