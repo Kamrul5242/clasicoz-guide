@@ -1,13 +1,13 @@
-# Clasicoz monitor — 2026-11-30
+# Clasicoz monitor — 2026-12-07
 
-**0 failing, 2 warnings, 32 ok, 3 skipped, 4 info.**
+**0 failing, 1 warnings, 32 ok, 3 skipped, 4 info.**
 
 ## DNS
 
 | | Check | Detail |
 |---|---|---|
 | ✅ | Nameservers are Cloudflare only | adi.ns.cloudflare.com, lennon.ns.cloudflare.com |
-| ✅ | MX records present | 30 route2.mx.cloudflare.net, 21 route1.mx.cloudflare.net, 70 route3.mx.cloudflare.net |
+| ✅ | MX records present | 70 route3.mx.cloudflare.net, 30 route2.mx.cloudflare.net, 21 route1.mx.cloudflare.net |
 | ✅ | SPF record | v=spf1 include:_spf.mx.cloudflare.net ~all |
 | ✅ | DMARC record | v=DMARC1; p=none; rua=mailto:540a78554e814ecf88fd4b49a93b3c3b@dmarc-reports.cloudflare.net |
 | ✅ | guide CNAME -> GitHub Pages (DNS only) | kamrul5242.github.io |
@@ -36,13 +36,13 @@
 | | Check | Detail |
 |---|---|---|
 | ✅ | GPTBot can read guide | HTTP 200, 74775 bytes |
-| ℹ️ | GPTBot on store | 550 bytes (GearLaunch challenge page, known platform limit; the guide covers this) |
+| ℹ️ | GPTBot on store | 531 bytes (GearLaunch challenge page, known platform limit; the guide covers this) |
 | ✅ | OAI-SearchBot can read guide | HTTP 200, 74775 bytes |
-| ℹ️ | OAI-SearchBot on store | 507 bytes (GearLaunch challenge page, known platform limit; the guide covers this) |
+| ℹ️ | OAI-SearchBot on store | 505 bytes (GearLaunch challenge page, known platform limit; the guide covers this) |
 | ✅ | PerplexityBot can read guide | HTTP 200, 74775 bytes |
-| ℹ️ | PerplexityBot on store | 573 bytes (GearLaunch challenge page, known platform limit; the guide covers this) |
+| ℹ️ | PerplexityBot on store | 553 bytes (GearLaunch challenge page, known platform limit; the guide covers this) |
 | ✅ | ClaudeBot can read guide | HTTP 200, 74775 bytes |
-| ℹ️ | ClaudeBot on store | 551 bytes (GearLaunch challenge page, known platform limit; the guide covers this) |
+| ℹ️ | ClaudeBot on store | 531 bytes (GearLaunch challenge page, known platform limit; the guide covers this) |
 
 ## Store SEO
 
@@ -68,15 +68,14 @@
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Live products | 92 (added 10, removed 13) |
-| ⚠️ | Products removed since last run | christmas-queen, too-tough-to-crumble, cool-santa, merry-dog-mom, sleep-in-resolution, troubles-last-resolutions, cozy-christmas-tee, gathering-of-crows-tee, meowy-christmas-cat-tee, two-titles-mom-and-grandma-tee, you-cant-scare-me-firefighter, every-student-can-learn-tee, dadcula |
+| ✅ | Live products | 92 (added 0, removed 0) |
 | ✅ | No "Keywords:" spam in descriptions |  |
 
 ## Gaps
 
 | | Check | Detail |
 |---|---|---|
-| ⚠️ | Descriptions under 200 characters | merry-metal, new-year-same-me, dadcula-shirt, zero-chill-mode, snowman-squad, naughty-ish-list, vintage-santa-night, resolution-nah |
+| ⚠️ | Descriptions under 200 characters | new-year-same-me, dadcula-shirt, merry-metal, zero-chill-mode, snowman-squad, naughty-ish-list, vintage-santa-night, resolution-nah |
 | ✅ | FAQ covers core buyer questions | 7 topics |
 | ✅ | Collections with fewer than 5 designs (content/design gap) |  |
 
