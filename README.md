@@ -18,6 +18,19 @@ The store itself sits behind a JavaScript challenge those crawlers can't pass.
 
 If a fetch fails or returns a suspiciously small catalog, the last good data is kept.
 
+## ChatGPT product discovery feed
+
+[Hosted feed](https://guide.clasicoz.shop/openai-product-feed.jsonl.gz) is a full US/USD
+snapshot using OpenAI’s stable compressed JSONL product feed format. It is regenerated
+and deployed by the same twice-daily workflow as the guide. In Business Hub, select
+**Use a hosted URL** and enter this address rather than uploading individual products.
+This does not replace the Google Merchant Center feed.
+
+The discovery feed includes all currently active public designs and product styles with
+the storefront’s default-color image. It includes only sizes that match the base price
+shown on the landing page, which cannot preselect a size. Stock is marked unknown because
+the store snapshot does not establish inventory. Ads and checkout are disabled.
+
 ## Run locally
 
 ```
