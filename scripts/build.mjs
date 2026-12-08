@@ -4,6 +4,7 @@
 import { readFile, writeFile, mkdir, rm, copyFile } from 'node:fs/promises';
 import { productAnswers, collectionFacts, collectionAnswers, buildGuides, guideAnswers } from './content.mjs';
 import { loadPosts } from './blog.mjs';
+import { buildOpenAIProductFeed } from './openai-feed.mjs';
 
 const SITE = 'https://guide.clasicoz.shop';
 const STORE = 'https://clasicoz.shop';
@@ -446,6 +447,10 @@ ${feedItems.join('\n')}
 </channel>
 </rss>
 `);
+
+const openAIProductFeed = buildOpenAIProductFeed(raw);
+out.set('/openai-product-feed.jsonl.gz', openAIProductFeed.compressed);
+console.log(`OpenAI product feed: ${openAIProductFeed.rows.length} US catalog rows`);
 
 out.set('/robots.txt', `# All crawlers welcome, including AI search and assistant crawlers.
 User-agent: *
