@@ -26,8 +26,8 @@ and deployed by the same twice-daily workflow as the guide. In Business Hub, sel
 **Use a hosted URL** and enter this address rather than uploading individual products.
 This does not replace the Google Merchant Center feed.
 
-The discovery feed includes all currently active public designs and product styles with
-the storefront’s default-color image. It includes only sizes that match the base price
+The discovery feed includes active public designs and product styles with the storefront’s
+default-color image, excluding campaigns selected for removal from ChatGPT. It includes only sizes that match the base price
 shown on the landing page, which cannot preselect a size. Stock is marked unknown because
 the store snapshot does not establish inventory. Ads and checkout are disabled.
 

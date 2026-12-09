@@ -3,6 +3,14 @@ import { gzipSync } from 'node:zlib';
 const STORE_URL = 'https://clasicoz.shop';
 const SELLER = 'Clasicoz Shop';
 
+// Merchant-selected exclusions apply only to the ChatGPT export, never the
+// underlying catalog or Google Merchant feed. Match full storefront slugs.
+const CHATGPT_EXCLUDED_SLUGS = new Set([
+  'dark-moon',
+  'vintage-christmas-stamp-tee',
+  'love-of-a-nurse',
+]);
+
 const CATEGORIES = {
   Apparel: 'Apparel & Accessories > Clothing',
   Drinkware: 'Home & Garden > Kitchen & Dining > Tableware > Drinkware',
@@ -10,6 +18,8 @@ const CATEGORIES = {
   'Canvas Prints': 'Home & Garden > Decor > Artwork',
 };
 
+const normalizedSlug = value => typeof value === 'string'
+  ? value.trim().replace(/^\/+|\/+$/g, '').toLowerCase() : '';
 const clean = value => typeof value === 'string' ? value.replace(/\s+/g, ' ').trim() : '';
 const truncate = (value, max) => Array.from(value).slice(0, max).join('');
 const token = value => encodeURIComponent(value).replace(/%20/g, '');
@@ -26,7 +36,8 @@ export function openAIProductRows(catalog) {
   const rows = [];
   const ids = new Set();
   for (const campaign of catalog) {
-    if (campaign.active !== true || campaign.stealthy) continue;
+    if (campaign.active !== true || campaign.stealthy
+      || CHATGPT_EXCLUDED_SLUGS.has(normalizedSlug(campaign.path))) continue;
     if (!campaign.campaignId || !/^[a-z0-9-]+$/i.test(campaign.path || '')) {
       throw new Error('Public catalog item is missing a stable campaign ID or storefront path');
     }
