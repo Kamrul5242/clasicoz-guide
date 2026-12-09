@@ -43,6 +43,14 @@ export function openAIProductRows(catalog) {
         || !Number.isSafeInteger(item.priceCents) || item.priceCents <= 0) {
         throw new Error(`Missing price, image or variant information for ${campaign.path} (${group})`);
       }
+      // The source extractor may fall back to the first color's image when its
+      // declared default is unavailable. Don't publish that mismatched image as
+      // the declared color, and don't guess a substitute or rewrite stable IDs.
+      if (!Array.isArray(item.colors) || !item.colors.some(option => clean(option).toLowerCase() === color.toLowerCase())) {
+        console.warn(`Skipping ChatGPT feed style ${group}: default color is not listed for ${campaign.path}`);
+        continue;
+      }
+
       // The landing URL preselects style and color, not size. Only offer sizes that
       // match its base price; never advertise surcharged sizes at a misleading price.
       const sizes = [...new Set((item.sizePrices || [])
