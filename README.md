@@ -12,7 +12,7 @@ The store itself sits behind a JavaScript challenge those crawlers can't pass.
    own API, the product details embedded in each product page, and the help-center answers, and
    writes `data/products.json` and `data/support.json`. New products appear automatically.
 2. `scripts/build.mjs` turns that data into the static site in `site/`: home, collections, one page
-   per product (canonical points to the store page), FAQ, `llms.txt`, `llms-full.txt`,
+   per product (canonical points to the readable guide page; purchase links go to the store), FAQ, `llms.txt`, `llms-full.txt`,
    `sitemap.xml`, `store-sitemap.xml`, `robots.txt`.
 3. The site is deployed to GitHub Pages at `guide.clasicoz.shop`.
 
