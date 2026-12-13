@@ -239,7 +239,7 @@ for (const p of products) {
     title: `${p.short} – ${BRAND}`,
     description: (p.desc || `${p.short} by ${BRAND}.`).slice(0, 158),
     path: `/products/${p.path}/`,
-    canonical: p.storeUrl, // the store page is the real product page; this is a readable copy
+    // Index this readable guide page; purchase links still point to the storefront.
     body: `
 <p class="crumbs"><a href="/">Guide</a>${coll ? ` › <a href="/collections/${coll.key}/">${esc(coll.name)}</a>` : ''} › ${esc(p.short)}</p>
 <div class="product">
@@ -261,7 +261,7 @@ ${relatedGuides(g => g.items.includes(p), 4)}`,
       sku: p.path, brand: { '@type': 'Brand', name: BRAND }, category: 'Apparel > T-Shirts > Graphic T-Shirts',
       offers: {
         '@type': 'AggregateOffer', priceCurrency: 'USD', lowPrice: p.low?.toFixed(2), highPrice: p.high?.toFixed(2),
-        offerCount: p.types.length, availability: 'https://schema.org/InStock', url: p.storeUrl,
+        offerCount: p.types.length, url: p.storeUrl,
         seller: { '@id': `${STORE}/#organization` },
       },
     }, {
