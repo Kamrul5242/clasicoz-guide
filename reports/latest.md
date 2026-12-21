@@ -1,13 +1,13 @@
-# Clasicoz monitor — 2026-12-14
+# Clasicoz monitor — 2026-12-21
 
-**0 failing, 1 warnings, 32 ok, 3 skipped, 4 info.**
+**0 failing, 2 warnings, 31 ok, 3 skipped, 4 info.**
 
 ## DNS
 
 | | Check | Detail |
 |---|---|---|
 | ✅ | Nameservers are Cloudflare only | adi.ns.cloudflare.com, lennon.ns.cloudflare.com |
-| ✅ | MX records present | 21 route1.mx.cloudflare.net, 30 route2.mx.cloudflare.net, 70 route3.mx.cloudflare.net |
+| ✅ | MX records present | 30 route2.mx.cloudflare.net, 21 route1.mx.cloudflare.net, 70 route3.mx.cloudflare.net |
 | ✅ | SPF record | v=spf1 include:_spf.mx.cloudflare.net ~all |
 | ✅ | DMARC record | v=DMARC1; p=none; rua=mailto:540a78554e814ecf88fd4b49a93b3c3b@dmarc-reports.cloudflare.net |
 | ✅ | guide CNAME -> GitHub Pages (DNS only) | kamrul5242.github.io |
@@ -40,9 +40,9 @@
 | ✅ | OAI-SearchBot can read guide | HTTP 200, 74775 bytes |
 | ℹ️ | OAI-SearchBot on store | 506 bytes (GearLaunch challenge page, known platform limit; the guide covers this) |
 | ✅ | PerplexityBot can read guide | HTTP 200, 74775 bytes |
-| ℹ️ | PerplexityBot on store | 573 bytes (GearLaunch challenge page, known platform limit; the guide covers this) |
+| ℹ️ | PerplexityBot on store | 569 bytes (GearLaunch challenge page, known platform limit; the guide covers this) |
 | ✅ | ClaudeBot can read guide | HTTP 200, 74775 bytes |
-| ℹ️ | ClaudeBot on store | 551 bytes (GearLaunch challenge page, known platform limit; the guide covers this) |
+| ℹ️ | ClaudeBot on store | 552 bytes (GearLaunch challenge page, known platform limit; the guide covers this) |
 
 ## Store SEO
 
@@ -61,7 +61,7 @@
 | ✅ | Social profiles (sameAs) identical | 3 on store |
 | ✅ | Disambiguation statement present |  |
 | ✅ | Profile reachable: www.tiktok.com | HTTP 200 |
-| ✅ | Profile reachable: www.instagram.com | HTTP 200 |
+| ⚠️ | Profile reachable: www.instagram.com | HTTP 429 |
 | ✅ | Profile reachable: www.facebook.com | HTTP 200 |
 
 ## Catalog
