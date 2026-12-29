@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T08:20:51.405Z",
+ "fetchedAt": "2026-12-29T20:48:37.421Z",
  "products": [
   {
    "path": "chill-claus",
@@ -16462,6 +16462,14 @@
       [
        "L",
        0
+      ],
+      [
+       "XL",
+       0
+      ],
+      [
+       "2XL",
+       350
       ]
      ]
     },
@@ -16476,10 +16484,10 @@
       "White"
      ],
      "sizes": [
+      "S",
       "M",
       "L",
       "2XL",
-      "S",
       "XL"
      ],
      "variantId": "hanes-S04V",
@@ -16487,6 +16495,10 @@
      "priceCents": 1973,
      "defaultImage": "https://gearlaunch-prod-imgix-secure.imgix.net/img/product/WomansV-neck_FRONT_fedb4daed2.png?fit=clamp&bg=262626&mark64=L2Y3MDJjZjgwLWJhOWQtNGQ2OC04MzRiLTgyZDFhZWQ1MmQxZg&markw=198&markx=139&marky=82&w=480&fm=jpg&q=75&ixlib=java-1.1.0&s=a348357274d451c8677219136c45eb6b",
      "sizePrices": [
+      [
+       "S",
+       0
+      ],
       [
        "M",
        0
